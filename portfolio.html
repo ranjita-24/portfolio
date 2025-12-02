@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ranjita | Full-Stack Developer</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {margin:0; padding:0; box-sizing:border-box; font-family:'Poppins', sans-serif;}
+    body {background:#0d1224; color:white;}
+
+    /* NAVBAR */
+    header {display:flex; justify-content:space-between; align-items:center; padding:25px 8%; background:#10162e; position:sticky; top:0; z-index:10;}
+    header h1 {font-size:26px; font-weight:700; color:#f5b754;}
+    header nav a {color:white; text-decoration:none; margin-left:30px; font-weight:500; transition:.3s;}
+    header nav a:hover {color:#f5b754;}
+
+    /* HERO */
+    .hero {display:flex; justify-content:space-between; align-items:center; padding:0px 8%; background:#0b1025;}
+    .hero-left {max-width:50%;}
+    .hero-left h2 {font-size:52px; font-weight:700; margin-bottom:10px;}
+    .hero-left h3 {font-size:28px; color:#f5b754; margin-bottom:20px; font-weight:600;}
+    .hero-left p {line-height:1.7; opacity:.85; margin-bottom:25px;}
+    .hero-left button {padding:14px 40px; background:#f5b754; border:none; border-radius:6px; color:#000; font-size:16px; cursor:pointer; font-weight:600;}
+
+    /* ABOUT */
+    .about {padding:0px 8%;}
+    .section-title {font-size:36px; font-weight:700; margin-bottom:25px; color:#f5b754;}
+    .about p {max-width:900px; line-height:1.8; opacity:.85; font-size:18px;}
+
+    /* PROJECTS */
+    .projects {padding:80px 8%; background:#0b1020;}
+    .project-grid {display:grid; grid-template-columns:repeat(3,1fr); gap:30px; margin-top:40px;}
+    .project-card {background:#13182e; padding:22px; border-radius:14px; transition:.3s; border:1px solid #2a3350;}
+    .project-card:hover {transform:translateY(-6px); box-shadow:0 0 15px #f5b75440;}
+    .project-card h4 {font-size:22px; margin-bottom:10px; color:#f5b754;}
+    .project-card p {opacity:.75; line-height:1.5; font-size:15px;}
+
+    /* CONTACT */
+    .contact {padding:80px 8%; text-align:center; background:#10162e;}
+    .contact h2 {font-size:32px; color:#f5b754; margin-bottom:15px;}
+    .contact p {max-width:600px; margin:0 auto 20px; opacity:.8;}
+    .contact a {padding:14px 30px; background:#f5b754; color:black; border-radius:6px; text-decoration:none; font-weight:600; font-size:18px;}
+
+    footer {text-align:center; padding:25px; opacity:.5; font-size:15px; background:#0b1020; margin-top:40px;}
+
+    @media(max-width:900px){
+      .hero {flex-direction:column; text-align:center;}
+      .hero-left {max-width:100%; margin-bottom:40px;}
+      .project-grid {grid-template-columns:1fr;}
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Ranjita</h1>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-left">
+    <h2>Hello, I'm <span style="color:#f5b754;">Ranjita</span> </h2>
+    <h3>Full-Stack Developer</h3>
+    <p>I build modern, clean, and performance-focused web apps. I love creating smooth UI, crafting scalable back-end systems, and solving real-world problems through technology.</p>
+    <button>Let's Talk</button>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <h2 class="section-title">About Me</h2>
+  <p>
+    I am a passionate Full-Stack Developer with experience in building interactive UI, scalable APIs, and smart applications.
+    I work with technologies like React, Node.js, Express, MongoDB, MySQL, HTML, CSS, and JavaScript.
+    I enjoy creating solutions that blend design, logic, and performance — transforming ideas into reality.
+  </p>
+</section>
+
+<section class="projects" id="projects">
+  <h2 class="section-title">Projects</h2>
+
+  <div class="project-grid">
+
+    <div class="project-card">
+      <h4>🎭 Deepfake Video Detection (GAN)</h4>
+      <p>A machine learning-based project that detects AI-generated fake videos using GAN architecture, frame analysis, and temporal aggregation. Helps identify manipulated content with high accuracy.</p>
+    </div>
+
+    <div class="project-card">
+      <h4>🎵 Spotify Clone</h4>
+      <p>A pixel-perfect Spotify-themed music player UI built using HTML, CSS, and JavaScript. Smooth hover effects, responsive layout, and a real-like music interface.</p>
+    </div>
+
+    <div class="project-card">
+      <h4>🖼️ Image Noise Removal App</h4>
+      <p>A web application built using Flask + OpenCV that adds noise, applies denoising filters, and displays real-time processed images. Includes Gaussian, Salt-Pepper noise & various cleaning filters.</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2>Let’s Work Together 🤝</h2>
+  <p>If you want to collaborate, hire me, or discuss your project idea, feel free to reach out anytime.</p>
+  <a href="mailto:ranjita@example.com">Email Me</a>
+</section>
+
+<footer>
+  © 2025 Ranjita — Full-Stack Developer
+</footer>
+
+</body>
+</html>
